@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rectanglevanmanor84.github.io/dead-by-daylight-build-tracker/sitemap.xml

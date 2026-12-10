@@ -1,0 +1,16 @@
+dead-by-daylight
+dead-by-daylight-windows
+dead-by-daylight-offline
+dead-by-daylight-tool
+dead-by-windows
+dead-by-offline
+dead-by-tool
+build-tracker
+loadout
+dbd-tools
+dead-by-daylight-progress-tracker
+dead-by-daylight-stats-tracker
+dead-by-daylight-session-log
+dead-by-daylight-build-tracker
+dead-by-daylight-build-tracker-windows
+dead-by-daylight-loadout-log
